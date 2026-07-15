@@ -1,0 +1,4 @@
+/bin/
+*.exe
+banking
+.DS_Store
